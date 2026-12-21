@@ -1,80 +1,48 @@
-# Hi, I’m Zonique ("ZON-NEEK")
+# Zonique Foyle
 
-I build cloud infrastructure, automation workflows, and containerized platforms using AWS, Python, Terraform, Docker, Kubernetes, Helm, Prometheus, and Grafana.
+# Cloud Infrastructure | Automation | Technology Solutions**
 
-My work focuses on infrastructure automation, Kubernetes orchestration, observability, CI/CD workflows, and cloud resource management. I enjoy building systems end to end from provisioning infrastructure and automating deployments to monitoring applications and troubleshooting distributed environments.
+I'm a technology professional with an MBA in Data Analytics and experience across business analytics, technical operations, and cloud infrastructure.
 
-My background combines cloud engineering, infrastructure automation, analytics, and operational problem solving with an emphasis on building reliable, scalable, and maintainable systems.
+My work focuses on cloud architecture, infrastructure automation, containerized applications, and system reliability. I'm particularly interested in applying cloud, data, and emerging technologies to improve business operations and support technology transformation.
 
----
+# Technical Expertise
 
-## Areas of Focus
+- **Cloud & Infrastructure:** AWS, Terraform, Python, Boto3
+- **DevOps & Containers:** Docker, Kubernetes, Helm, GitHub Actions
+- **Monitoring & Operations:** Prometheus, Grafana, Linux
+- **Architecture & Automation:** AWS networking, IAM, CI/CD, event-driven systems
+- **Business & Analytics:** Data analysis, process improvement, technical problem-solving
 
-- AWS Cloud Infrastructure
-- Infrastructure as Code with Terraform
-- Python Automation with boto3
-- Docker & Containerized Workflows
-- Kubernetes Deployments & Orchestration
-- Helm & Kubernetes Platform Engineering
-- Prometheus & Grafana Monitoring
-- CI/CD with GitHub Actions
-- Event-Driven Architectures
-- AWS Networking & Security
-- Linux & System Troubleshooting
+# Selected Projects
 
----
+**[AWS Cloud Resource Manager](#)**  
+Python-based automation for provisioning and managing AWS networking and compute resources using Boto3.
 
-## Featured Projects
+**[Terraform Infrastructure Automation](#)**  
+Infrastructure-as-code implementation for repeatable AWS networking and EC2 deployments.
 
-### Kubernetes Monitoring Stack
+**[Kubernetes Monitoring Stack](#)**  
+Containerized monitoring environment using Kubernetes, Prometheus, and Grafana.
 
-Built a Kubernetes-based monitoring stack using Flask, Prometheus, and Grafana for real time observability and metrics visualization. Configured Prometheus scraping, Grafana dashboards, Kubernetes deployments, services, and local cluster orchestration with Kind.
+**[Kubernetes CI/CD Pipeline](#)**  
+Automated container build, deployment, and validation workflows using GitHub Actions.
 
-### Helm Kubernetes Platform
+**[AWS Event-Driven Architecture](#)**  
+Asynchronous processing architecture using Amazon S3, SQS, and SNS.
 
-Built a Helm-based Kubernetes platform for managing reusable application deployments, centralized configuration, and scalable orchestration workflows using Deployments, Services, ConfigMaps, and Horizontal Pod Autoscaling.
+# Certifications
 
-### Kubernetes CI/CD Pipeline
+- AWS Certified Solutions Architect – Associate
+- AWS Certified AI Practitioner
+- HashiCorp Certified: Terraform Associate
+- AWS Certified Cloud Practitioner
 
-Built a CI/CD pipeline using GitHub Actions, Docker, and Kubernetes to automate container builds, deployment workflows, and deployment validation processes.
+# Education
 
-### Terraform Infrastructure Automation
+**Master of Business Administration (MBA)**  
+Concentration in Data Analytics
 
-Provisioned AWS infrastructure using Terraform including VPCs, public subnets, route tables, Internet Gateway, security groups, and EC2 deployment with a live web server.
+# Connect
 
-### Cloud Resource Manager
-
-Developed a Python and boto3 automation tool for provisioning AWS networking and compute resources using reusable and idempotent infrastructure workflows.
-
-### Flask Kubernetes Deployment
-
-Deployed a Dockerized Flask API into Kubernetes using deployments, pods, services, scaling workflows, and local orchestration with Docker Desktop Kubernetes.
-
-### Terraform CI/CD Pipeline
-
-Created a GitHub Actions workflow to automatically validate Terraform infrastructure code on pushes and pull requests.
-
-### S3 Event-Driven System
-
-Designed an event-driven AWS architecture using S3, SQS, and SNS with asynchronous processing, retry handling, and dead-letter queue recovery workflows.
-
-### S3 IAM Automation
-
-Built AWS IAM and S3 automation workflows for programmatic resource provisioning and access management.
-
----
-
-## Currently Working On
-
-- Kubernetes networking and scaling
-- Monitoring and observability workflows
-- Advanced CI/CD automation
-- Multi-environment Terraform deployments
-- Infrastructure deployment patterns
-- Kubernetes platform engineering concepts
-
----
-
-## 🔗 Links
-
-LinkedIn: https://www.linkedin.com/in/zonique-foyle/
+[LinkedIn](https://www.linkedin.com/in/zonique-foyle/)
